@@ -28,13 +28,11 @@ Linux is an open-source operating system. Developers use it for programming, ser
 | `ip a` | Shows network information |
 
 ## System Information
-(Fill this after running the commands in your terminal)
-
-- Operating System:
-- Kernel version:
-- RAM:
-- Disk size:
-- Username:
+- Operating System: Windows 11 running Git Bash (Linux-like terminal)
+- Kernel version: 3.6.10-5a1665c8.x86_64
+- RAM: (see note below)
+- Disk size: 475G total, 118G used, 357G available
+- Username: Atul
 
 ## What I Learned
 - I learned how to move around the file system using the terminal.
