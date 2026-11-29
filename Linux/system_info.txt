@@ -1,0 +1,5 @@
+MINGW64_NT-10.0-26300 LAPTOP-H5GRQE7I 3.6.10-5a1665c8.x86_64 2026-09-28 10:40 UTC x86_64 Msys
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  475G  118G  357G  25% /
+Atul
+Total Physical Memory:         15,814 MB
