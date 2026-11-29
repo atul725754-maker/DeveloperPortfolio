@@ -1,28 +1,30 @@
-# Atul Chaudhary — Developer Portfolio
+# Developer Portfolio
 
-> B.Tech CSE Student | K.R. Mangalam University, Gurugram | Batch 2024-28
+**Name:** Atul Chaudhary
+**Roll No:** 2601010045
+**Course:** B.Tech CSE (Core)
+**Email:** atul725754@gmail.com
 
----
+## Overview
+A Beginner Developer Ecosystem Portfolio showing the skills I learned across four labs: Linux, shell scripting, Git and API interaction, and professional documentation.
 
-## Repository Index
+## Repository Structure
+| Folder | Question | Contents |
+|---|---|---|
+| Linux/ | Q1 (CO1) | System profile and Linux command outputs |
+| ShellScripts/ | Q2 (CO2) | Bash automation scripts |
+| API/ | Q3 (CO3) | Python API script and JSON response |
+| Portfolio/ | Q4 (CO4) | Resume PDF, learning roadmap, LinkedIn screenshot |
+| Screenshots/ | | Supporting screenshots for all sections |
 
-| Repository | Description | Tech Stack | Status |
-|------------|-------------|------------|--------|
-| [cse103-lab-LAB3](https://github.com/atul725754-maker/cse103-lab-LAB3) | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
-| [developer-portfolio](https://github.com/atul725754-maker/developer-portfolio) | This portfolio index | Markdown | Active |
+## How to Run
+- Shell scripts: `chmod +x script.sh && ./script.sh`
+- API script: `pip install requests && python3 api_script.py`
 
----
+## Skills Demonstrated
+Linux commands, Bash scripting, Git and GitHub, Python, REST APIs, Markdown documentation
 
-## Current Skills
-
-Python [█████░░░░░] 50%
-Linux / Bash [████░░░░░░] 40%
-Git / GitHub [█████░░░░░] 50%
-
----
-
-## Learning Roadmap
-See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for my full 6-semester plan.
-
-## Progress Tracker
-See [PROGRESS.md](./PROGRESS.md) for coding platform progress.
+## Links
+- GitHub: https://github.com/atul725754-maker
+- Repository: https://github.com/atul725754-maker/DeveloperPortfolio
+- LinkedIn: (add your link later)
